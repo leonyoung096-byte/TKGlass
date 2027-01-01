@@ -1,0 +1,8 @@
+Package: com.leon.tkglass
+Name: TKGlass
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Force TikTok Liquid Glass experiments on
+Maintainer: Leon
+Author: Leon
+Section: Tweaks
